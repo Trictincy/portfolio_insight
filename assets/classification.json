@@ -1,0 +1,45 @@
+{
+  "_comment": "可编辑的分类映射。键为账单中的标的代码；新标的若未列出会归入 default。hkSymbols 用于时区/计价判断的兜底（主判断依据为成交币种 HKD）。",
+  "default": {"sector": "其他", "region": "美国", "theme": "其他"},
+  "hkSymbols": ["1228", "3330", "700"],
+  "sectors": {
+    "1228": {"sector": "生物医药", "region": "中国香港", "theme": "港股/生物医药"},
+    "3330": {"sector": "黄金矿业", "region": "中国香港", "theme": "黄金/港股"},
+    "700": {"sector": "互联网", "region": "中国香港", "theme": "港股/互联网"},
+    "AAPL": {"sector": "科技硬件", "region": "美国", "theme": "美股科技"},
+    "AMZN": {"sector": "电商/云", "region": "美国", "theme": "美股科技"},
+    "GOOG": {"sector": "互联网", "region": "美国", "theme": "美股科技"},
+    "MSFT": {"sector": "软件/云", "region": "美国", "theme": "软件/安全"},
+    "ARM": {"sector": "半导体", "region": "美国", "theme": "半导体"},
+    "AVGO": {"sector": "半导体", "region": "美国", "theme": "半导体"},
+    "MRVL": {"sector": "半导体", "region": "美国", "theme": "半导体"},
+    "TSM": {"sector": "半导体", "region": "美国", "theme": "半导体"},
+    "CRWD": {"sector": "网络安全", "region": "美国", "theme": "软件/安全"},
+    "PLTR": {"sector": "数据分析", "region": "美国", "theme": "软件/安全"},
+    "RKLB": {"sector": "航天", "region": "美国", "theme": "航天/无人机"},
+    "UMAC": {"sector": "无人机", "region": "美国", "theme": "航天/无人机"},
+    "COIN": {"sector": "加密金融", "region": "美国", "theme": "加密/金融科技"},
+    "CRCL": {"sector": "稳定币", "region": "美国", "theme": "加密/金融科技"},
+    "HOOD": {"sector": "金融科技", "region": "美国", "theme": "加密/金融科技"},
+    "IBIT": {"sector": "比特币ETF", "region": "美国", "theme": "加密/金融科技"},
+    "TSLA": {"sector": "电动车", "region": "美国", "theme": "电动车"},
+    "GLD": {"sector": "黄金ETF", "region": "美国", "theme": "黄金/港股"},
+    "QQQ": {"sector": "纳指100 ETF", "region": "美国", "theme": "宽基/收益ETF"},
+    "JEPI": {"sector": "收益型ETF", "region": "美国", "theme": "宽基/收益ETF"},
+    "PFF": {"sector": "优先股ETF", "region": "美国", "theme": "宽基/收益ETF"},
+    "TLT": {"sector": "长期国债ETF", "region": "美国", "theme": "固收"},
+    "IEI": {"sector": "中期国债ETF", "region": "美国", "theme": "固收"},
+    "SPY": {"sector": "标普500 ETF", "region": "美国", "theme": "宽基/收益ETF"}
+  },
+  "currencySector": {
+    "HKD": {"sector": "外汇", "region": "中国香港", "theme": "外汇"},
+    "JPY": {"sector": "外汇", "region": "日本", "theme": "外汇"},
+    "USD": {"sector": "外汇", "region": "美国", "theme": "外汇"},
+    "USD.HKD": {"sector": "外汇", "region": "中国香港", "theme": "外汇"}
+  },
+  "optionSector": {"sector": "期权", "region": "美国", "theme": "期权"},
+  "benchmarks": [
+    {"key": "SPY", "symbol": "SPY", "label": "S&P 500 (SPY)", "exchange": "SMART", "currency": "USD"},
+    {"key": "QQQ", "symbol": "QQQ", "label": "纳斯达克100 (QQQ)", "exchange": "SMART", "currency": "USD"}
+  ]
+}
